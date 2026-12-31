@@ -21,7 +21,7 @@ module.exports = {
   "explorers": [
     {
       "name": "ShimonayScan",
-      "url": "https://shimonay.xyz/explorer.html",
+      "url": "https://shimonay.xyz/explorer.html#",
       "standard": "EIP3091"
     }
   ]
